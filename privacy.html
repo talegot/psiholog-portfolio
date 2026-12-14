@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Политика обработки персональных данных · Анна Соколова</title>
+<meta name="description" content="Как сайт психолога Анны Соколовой обращается с персональными данными: какие данные обрабатываются, зачем, сколько хранятся и как отозвать согласие.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2716%27 fill=%27%23c9d3bd%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%276.5%27 fill=%27none%27 stroke=%27%23232f26%27 stroke-width=%271.6%27/%3E%3C/svg%3E">
+<style>
+  :root {
+    --canvas: #f6f2ea; --surface: #fffdf9;
+    --ink: #2b2622; --soft: #6f655c; --deep: #4f6653;
+    --hair: rgb(43 38 34 / .12);
+    --font-display: "Lora", Georgia, "Times New Roman", serif;
+    --font-text: "Inter", "Segoe UI", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { background: var(--canvas); }
+  body { margin: 0; color: var(--ink); font-family: var(--font-text); font-size: 1.0625rem; line-height: 1.65; -webkit-font-smoothing: antialiased; }
+  a { color: var(--ink); text-decoration-thickness: 1px; text-underline-offset: .18em; }
+  a:hover { color: var(--deep); }
+  .wrap { max-width: 46rem; margin: 0 auto; padding: 0 24px; }
+
+  .top { border-bottom: 1px solid var(--hair); background: var(--canvas); }
+  .top__in { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; flex-wrap: wrap; padding-block: 8px; }
+  .top__mark { font-family: var(--font-display); font-weight: 500; font-size: 1rem; text-decoration: none; display: inline-flex; align-items: center; gap: .5em; }
+  .top__mark i { width: 1.3em; height: 1.3em; border-radius: 50%; background: #c9d3bd; display: inline-grid; place-items: center; flex: none; }
+  .top__mark i::before { content: ""; width: .6em; height: .6em; border-radius: 50%; border: 1.5px solid #232f26; }
+  .top__back { font-size: .95rem; color: var(--soft); text-decoration: none; display: inline-flex; align-items: center; gap: .4em; min-height: 44px; }
+  .top__back:hover { color: var(--ink); }
+
+  main { padding: clamp(2.5rem, 6vw, 4.5rem) 0 0; }
+  h1 { font-family: var(--font-display); font-weight: 500; font-size: clamp(1.75rem, 1.2rem + 2vw, 2.6rem); line-height: 1.15; margin: 0 0 .6rem; letter-spacing: 0; text-wrap: balance; }
+  .lead { font-size: clamp(1.02rem, .95rem + .3vw, 1.15rem); color: var(--soft); margin: 0 0 2.5rem; max-width: 60ch; text-wrap: pretty; }
+  h2 { font-family: var(--font-display); font-weight: 500; font-size: clamp(1.2rem, 1rem + .6vw, 1.45rem); line-height: 1.3; margin: 2.5rem 0 .75rem; letter-spacing: 0; }
+  p { margin: 0 0 1rem; text-wrap: pretty; }
+  ul { margin: 0 0 1rem; padding-left: 1.15rem; }
+  li { margin-bottom: .4rem; }
+  small, .muted { color: var(--soft); }
+  .req { background: var(--surface); border-radius: 14px; padding: 1.15rem 1.35rem; box-shadow: 0 1px 0 var(--hair), 0 8px 24px rgb(46 39 33 / .06); margin: 1rem 0 1.5rem; }
+  .req p { margin: 0; }
+  .req p + p { margin-top: .4rem; }
+  .note { border-left: 3px solid #c9d3bd; padding: .2rem 0 .2rem 1rem; color: var(--soft); font-size: .98rem; margin: 1.25rem 0; }
+  .updated { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid var(--hair); color: var(--soft); font-size: .9rem; }
+
+  footer { margin-top: 3.5rem; border-top: 1px solid var(--hair); padding: 1.5rem 0 2.5rem; color: var(--soft); font-size: .9rem; }
+  footer a { color: var(--soft); }
+
+  @media (max-width: 600px) {
+    body { font-size: 1rem; }
+    .wrap { padding: 0 20px; }
+    .top__mark { font-size: .95rem; }
+    .top__mark i { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top__in">
+    <a class="top__mark" href="index.html"><i aria-hidden="true"></i>Анна Соколова · психолог и психоаналитик</a>
+    <a class="top__back" href="index.html"><span aria-hidden="true">←</span> На главную</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+
+    <h1>Политика обработки персональных данных</h1>
+    <p class="lead">Коротко: на сайте нет cookie с аналитикой и нет серверного сбора данных. Форма записи работает прямо в браузере – текст не отправляется на сайт, а открывается в вашем мессенджере.</p>
+
+    <h2>1. Кто обрабатывает данные</h2>
+    <div class="req">
+      <p><b>Оператор:</b> Соколова Анна Викторовна, психолог, г. Новосибирск, ул. Ленина, 10.</p>
+      <p><b>Реквизиты:</b> ИНН {{ИНН}} · ОГРНИП {{ОГРНИП}} (заполняется, если работа ведётся как ИП; для самозанятой – ИНН и статус).</p>
+      <p><b>Связаться по вопросам данных:</b> +7 900 000-00-00, e-mail {{email}}.</p>
+    </div>
+
+    <h2>2. Какие данные обрабатываются</h2>
+    <p>На сайте есть форма записи, но она ничего не отправляет на сервер: браузер собирает текст сообщения у вас на устройстве, и оттуда вы отправляете его сами. На сайте эти данные не сохраняются.</p>
+    <p>Когда вы пишете в мессенджер или звоните по номеру с сайта, вы передаёте данные в этих сервисах и в разговоре. Для записи обычно нужны:</p>
+    <ul>
+      <li>имя и удобный способ связи (телефон, ник в мессенджере);</li>
+      <li>удобные дни и время, формат встречи – очно или онлайн;</li>
+      <li>то, что вы сами решите рассказать о своём запросе.</li>
+    </ul>
+    <p>Технические данные (IP-адрес, время запроса) могут попадать в обычные журналы хостинга – они нужны для работы сайта и защиты от атак.</p>
+
+    <h2>3. Зачем и на каком основании</h2>
+    <p>Данные обрабатываются, чтобы ответить на обращение, согласовать время и провести консультацию. Основания – ваше согласие, выраженное отправкой сообщения или звонком, и необходимость исполнить договор об оказании услуг (ст. 6 Федерального закона № 152-ФЗ «О персональных данных»).</p>
+    <p>Данные не используются для рекламы, не продаются и не передаются третьим лицам, кроме случаев, прямо предусмотренных законом.</p>
+
+    <div class="note">Пожалуйста, не отправляйте в первом сообщении то, что не готовы доверить переписке: диагнозы, данные о здоровье, документы. Такие вещи лучше обсуждать на встрече или по защищённой видеосвязи.</div>
+
+    <h2>4. Сколько хранятся</h2>
+    <p>Переписка и записи о договорённостях хранятся, пока это нужно для работы и не дольше, чем требуется законом. Если вы просите удалить – данные удаляются, кроме того, что обязательно хранить по закону.</p>
+
+    <h2>5. Ваши права</h2>
+    <ul>
+      <li>узнать, какие ваши данные обрабатываются, и получить их копию;</li>
+      <li>попросить уточнить, исправить или удалить данные;</li>
+      <li>отозвать согласие в любой момент – достаточно написать или позвонить по контактам выше;</li>
+      <li>обратиться в Роскомнадзор или суд, если считаете, что права нарушены.</li>
+    </ul>
+    <p>Запрос рассматривается в течение 10 рабочих дней с момента получения.</p>
+
+    <h2>6. Cookie и внешние сервисы</h2>
+    <p>Сайт не ставит cookie и не подключает системы веб-аналитики. Шрифты загружаются с сервера Google Fonts – при этом Google получает IP-адрес вашего устройства, как при любом обращении к внешнему сайту. Кнопки Telegram, WhatsApp и MAX ведут на соответствующие сервисы, и дальше действуют их собственные правила обработки данных.</p>
+
+    <h2>7. Изменения</h2>
+    <p>Политика может обновляться: например, если на сайте появится форма записи или аналитика. Актуальная версия всегда на этой странице.</p>
+
+    <p class="updated">Обновлено 13 декабря 2026 года.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Анна Соколова · психолог и психоаналитик, Новосибирск · </span><a href="index.html">на главную</a>
+  </div>
+</footer>
+
+</body>
+</html>
