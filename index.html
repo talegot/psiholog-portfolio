@@ -25,6 +25,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2716%27 fill=%27%23c9d3bd%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%276.5%27 fill=%27none%27 stroke=%27%23232f26%27 stroke-width=%271.6%27/%3E%3C/svg%3E">
 <link rel="stylesheet" href="vibe.css">
+<link rel="stylesheet" href="otzyv-karusel.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ProfessionalService","name":"Анна Соколова — психолог и психоаналитик","alternateName":"Психолог Анна Соколова","description":"Психолог и психоаналитик в Новосибирске: личный и семейный приём, взрослые и подростки, очно и онлайн. Психоанализ, КПТ, EMDR.","url":"https://talegot.github.io/psiholog-portfolio/","image":"https://talegot.github.io/psiholog-portfolio/assets/og.jpg","telephone":"+79000000000","priceRange":"от 7000 ₽","currenciesAccepted":"RUB","paymentAccepted":"Наличные, банковский перевод","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"10:00","closes":"21:00"}],"address":{"@type":"PostalAddress","streetAddress":"ул. Ленина, 10","addressLocality":"Новосибирск","addressCountry":"RU"},"areaServed":{"@type":"City","name":"Новосибирск"},"knowsAbout":["психоанализ","когнитивно-поведенческая терапия","EMDR (ДПДГ)","эмоционально-образная терапия","семейное консультирование"],"memberOf":[{"@type":"Organization","name":"ЕАРПП"},{"@type":"Organization","name":"ЕСРР, ECPP (Вена, Австрия)"},{"@type":"Organization","name":"Национальная ассоциация EMDR"}]}
 </script>
@@ -581,20 +582,105 @@
             <span class="v-soft">34 отзыва</span>
           </div>
         </div>
-        <ul class="reviews__list" data-v-in data-v-stagger="90">
-          <li class="reviews__item reviews__item--big">
-            <p class="reviews__text">«Пришла с ощущением, что со мной что-то не так, а ушла с мыслью, что я нормальная. Анна не даёт готовых ответов, но задаёт точные вопросы - и постепенно становится понятно, откуда всё взялось».</p>
-            <p class="reviews__meta"><b>Марина</b> · 18 ноября · <span class="reviews__stars reviews__stars--sm" style="--r: 5" role="img" aria-label="оценка 5 из 5"></span></p>
-          </li>
-          <li class="reviews__item">
-            <p class="reviews__text">«До этого был у трёх специалистов и только здесь почувствовал, что меня действительно слышат. Спокойный темп, никакого давления. Через полгода впервые за долгое время сплю нормально».</p>
-            <p class="reviews__meta"><b>Дмитрий</b> · 5 октября · <span class="reviews__stars reviews__stars--sm" style="--r: 5" role="img" aria-label="оценка 5 из 5"></span></p>
-          </li>
-          <li class="reviews__item">
-            <p class="reviews__text">«Начинали вдвоём, потому что не могли договориться о простых вещах. Не ждала, что поможет, но ссоры почти исчезли, и мы научились разговаривать без упрёков».</p>
-            <p class="reviews__meta"><b>Ольга</b> · 22 сентября · <span class="reviews__stars reviews__stars--sm" style="--r: 5" role="img" aria-label="оценка 5 из 5"></span></p>
-          </li>
-        </ul>
+        <!-- карусель отзывов: блок Otzyv_karusel_karty (otzyv-karusel.css + otzyv-karusel.js) -->
+        <div class="ok-karusel" data-ok-karusel role="region" aria-roledescription="карусель" aria-label="Отзывы клиентов">
+          <div class="ok-viewport">
+            <ul class="ok-track">
+
+              <li class="ok-slide">
+                <figure class="ok-card">
+                  <span class="ok-card__mark" aria-hidden="true">“</span>
+                  <div class="ok-card__top">
+                    <span class="ok-stars" style="--r: 5" role="img" aria-label="Оценка 5 из 5"></span>
+                  </div>
+                  <blockquote class="ok-card__text">
+                    <p>«Пришла с ощущением, что со мной что-то не так, а ушла с мыслью, что я нормальная. Анна не даёт готовых ответов, но задаёт точные вопросы - и постепенно становится понятно, откуда всё взялось».</p>
+                  </blockquote>
+                  <figcaption class="ok-card__who">
+                    <span class="ok-card__ava" aria-hidden="true">М</span>
+                    <span class="ok-card__meta"><b>Марина</b><span>18 ноября · личная терапия</span></span>
+                  </figcaption>
+                </figure>
+              </li>
+
+              <li class="ok-slide">
+                <figure class="ok-card">
+                  <span class="ok-card__mark" aria-hidden="true">“</span>
+                  <div class="ok-card__top">
+                    <span class="ok-stars" style="--r: 5" role="img" aria-label="Оценка 5 из 5"></span>
+                  </div>
+                  <blockquote class="ok-card__text">
+                    <p>«До этого был у трёх специалистов и только здесь почувствовал, что меня действительно слышат. Спокойный темп, никакого давления. Через полгода впервые за долгое время сплю нормально».</p>
+                  </blockquote>
+                  <figcaption class="ok-card__who">
+                    <span class="ok-card__ava" aria-hidden="true">Д</span>
+                    <span class="ok-card__meta"><b>Дмитрий</b><span>5 октября · личная терапия</span></span>
+                  </figcaption>
+                </figure>
+              </li>
+
+              <li class="ok-slide">
+                <figure class="ok-card">
+                  <span class="ok-card__mark" aria-hidden="true">“</span>
+                  <div class="ok-card__top">
+                    <span class="ok-stars" style="--r: 5" role="img" aria-label="Оценка 5 из 5"></span>
+                  </div>
+                  <blockquote class="ok-card__text">
+                    <p>«Начинали вдвоём, потому что не могли договориться о простых вещах. Не ждала, что поможет, но ссоры почти исчезли, и мы научились разговаривать без упрёков».</p>
+                  </blockquote>
+                  <figcaption class="ok-card__who">
+                    <span class="ok-card__ava" aria-hidden="true">О</span>
+                    <span class="ok-card__meta"><b>Ольга</b><span>22 сентября · семейная терапия</span></span>
+                  </figcaption>
+                </figure>
+              </li>
+
+              <li class="ok-slide">
+                <figure class="ok-card">
+                  <span class="ok-card__mark" aria-hidden="true">“</span>
+                  <div class="ok-card__top">
+                    <span class="ok-stars" style="--r: 5" role="img" aria-label="Оценка 5 из 5"></span>
+                  </div>
+                  <blockquote class="ok-card__text">
+                    <p>«Живу в другом городе, занимались по видеосвязи. Думала, так не работает, а через пару месяцев заметила, что спокойнее реагирую на то, что раньше выбивало из колеи».</p>
+                  </blockquote>
+                  <figcaption class="ok-card__who">
+                    <span class="ok-card__ava" aria-hidden="true">Е</span>
+                    <span class="ok-card__meta"><b>Екатерина</b><span>12 августа · онлайн</span></span>
+                  </figcaption>
+                </figure>
+              </li>
+
+              <li class="ok-slide">
+                <figure class="ok-card">
+                  <span class="ok-card__mark" aria-hidden="true">“</span>
+                  <div class="ok-card__top">
+                    <span class="ok-stars" style="--r: 5" role="img" aria-label="Оценка 5 из 5"></span>
+                  </div>
+                  <blockquote class="ok-card__text">
+                    <p>«Долго считал, что разбираться в себе - не мужское дело. Оказалось, что это просто разговор, после которого становится легче дышать. Жалею только, что не пришёл раньше».</p>
+                  </blockquote>
+                  <figcaption class="ok-card__who">
+                    <span class="ok-card__ava" aria-hidden="true">С</span>
+                    <span class="ok-card__meta"><b>Сергей</b><span>3 июля · личная терапия</span></span>
+                  </figcaption>
+                </figure>
+              </li>
+
+            </ul>
+          </div>
+
+          <div class="ok-controls">
+            <button class="ok-arrow ok-arrow--prev" type="button" aria-label="Предыдущий отзыв">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+            </button>
+            <div class="ok-dots" role="group" aria-label="Выбор отзыва"></div>
+            <button class="ok-arrow ok-arrow--next" type="button" aria-label="Следующий отзыв">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+          <p class="ok-live" aria-live="polite"></p>
+        </div>
       </div>
     </section>
 
@@ -650,6 +736,7 @@
 </div>
 
 <script src="vibe.js"></script>
+<script src="otzyv-karusel.js"></script>
 <script>
   // На телефоне пины короче, а «Мифы» не закрепляем: там карточки читаются подряд.
   if (window.matchMedia('(max-width: 860px)').matches) {
