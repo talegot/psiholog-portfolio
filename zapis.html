@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Запись на встречу · Анна Соколова, психолог и психоаналитик</title>
 <meta name="description" content="Запись на консультацию психолога Анны Соколовой: заполните три поля и отправьте сообщение в Telegram или WhatsApp. Данные не сохраняются на сайте.">
-<meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -107,7 +106,7 @@
   <div class="wrap">
 
     <h1>Запись на встречу</h1>
-    <p class="lead">Заполните поля и нажмите кнопку мессенджера. Это демонстрационная форма: сообщение никуда не уйдёт, но видно, как в рабочей версии клиент напишет вам первым.</p>
+    <p class="lead">Заполните поля и нажмите кнопку мессенджера – сообщение откроется в нём с уже готовым текстом, останется только отправить.</p>
 
     <form class="card" id="zayavka" novalidate>
       <div class="row">
@@ -153,7 +152,7 @@
           В MAX
         </button>
       </div>
-      <p class="hint">Это демо: текст собирается у вас в браузере и никуда не отправляется. В рабочей версии он уйдёт в выбранный мессенджер.</p>
+      <p class="hint">Текст собирается у вас в браузере и никуда не отправляется, пока вы сами не нажмёте «отправить» в мессенджере.</p>
       <p class="status" id="status" role="status" aria-live="polite"></p>
 
       <div class="mini">
@@ -226,6 +225,12 @@
 
   form.addEventListener('submit', function (e) { e.preventDefault(); });
 
+  var LINKS = {
+    wa: 'https://wa.me/79000000000?text=',
+    tg: 'https://t.me/anna_sokolova_psy',
+    max: 'https://max.ru/anna_sokolova'
+  };
+
   document.querySelectorAll('[data-send]').forEach(function (btn) {
     btn.addEventListener('click', function () {
       if (!validate()) {
@@ -235,9 +240,16 @@
         return;
       }
       var names = { wa: 'WhatsApp', tg: 'Telegram', max: 'MAX' };
-      var channel = names[btn.dataset.send] || 'мессенджере';
-      copyText(buildText());
-      flash('Это демо: сообщение никуда не уходит. В рабочей версии здесь откроется чат в ' + channel + ' с готовым текстом.');
+      var channel = btn.dataset.send;
+      var text = buildText();
+      if (channel === 'wa') {
+        window.open(LINKS.wa + encodeURIComponent(text), '_blank', 'noopener');
+        flash('Открылся WhatsApp: сообщение уже набрано – осталось нажать «отправить».');
+      } else {
+        copyText(text);
+        window.open(LINKS[channel], '_blank', 'noopener');
+        flash('Открылся чат в ' + names[channel] + '. Текст заявки скопирован – вставьте его в сообщение.');
+      }
     });
   });
 
